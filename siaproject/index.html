@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chainsaw Man | Fan Database</title>
+    <style>
+        /* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #1a1a1a; /* Dark Black */
+    color: #ffffff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: #ff4500; /* Safety Orange */
+    color: #000;
+    text-align: center;
+    padding: 3rem 1rem;
+    border-bottom: 8px solid #000;
+}
+
+header h1 {
+    font-size: 4rem;
+    letter-spacing: -2px;
+    text-transform: uppercase;
+    font-weight: 900;
+}
+
+/* Layout */
+.container {
+    max-width: 1000px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.character-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+/* Character Cards */
+.card {
+    background-color: #262626;
+    border: 2px solid #ff4500;
+    padding: 1.5rem;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.03);
+    background-color: #333;
+}
+
+.card h2 {
+    color: #ff4500;
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+}
+
+.alias {
+    display: block;
+    font-weight: bold;
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+    color: #bbb;
+    text-transform: italic;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 2rem;
+    font-size: 0.8rem;
+    color: #666;
+}</style>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>CHAINSAW MAN</h1>
+        <p>Public Safety Devil Hunters</p>
+    </header>
+
+    <main class="container">
+        <section class="character-grid">
+            <div class="card">
+                <h2>Denji</h2>
+                <img src="denji.jpg">
+                <span class="alias">The Chainsaw Devil</span>
+                <p>A young man living as a Devil Hunter to pay off his deceased father's debt. After merging with his pet Pochita, he gains the ability to transform parts of his body into chainsaws.</p>
+            </div>
+
+            <div class="card">
+                <h2>Makima</h2>
+                <img src="makima.jpg"style="width: 225px; height: auto;">
+                <span class="alias">Control Devil</span>
+                <p>A high-ranking Public Safety Devil Hunter who took Denji in as her human pet. She is mysterious, highly intelligent, and commands immense power over others.</p>
+            </div>
+
+            <div class="card">
+                <h2>Aki Hayakawa</h2>
+                <img src="aki.jpg " style="width: 225px; height: auto;">
+                <span class="alias">Public Safety Agent</span>
+                <p>A stoic Devil Hunter working under Makima's special division. He is driven by a deep-seated revenge against the Gun Devil and holds contracts with the Fox and Curse Devils.</p>
+            </div>
+
+            <div class="card">
+                <h2>Power</h2>
+                <img src="power.jpg">
+                <span class="alias">Blood Fiend</span>
+                <p>Denji's partner and a Public Safety Devil Hunter. As a Blood Fiend, she can manipulate her own blood to create weapons. She is chaotic, rude, and deeply loves her cat, Meowy.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Chainsaw Man Fan Project</p>
+    </footer>
+
+</body>
+</html>
